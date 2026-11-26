@@ -17,3 +17,6 @@ Manually clicking through the Hyper-V Manager wizard to configure TPM key protec
 
 ```powershell
 .\Deploy-Win11VM.ps1 -VMName "Win11-Lab01" -ISOPath "D:\ISOs\Win11_x64.iso" -MemoryStartupBytes 8GB -ProcessorCount 4
+
+## License
+Distributed under the MIT License. See `LICENSE` for more information.
